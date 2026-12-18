@@ -20,12 +20,12 @@ I’m an IT leader and network product manager based in North Metro Atlanta. Ove
 
 ### Selected projects
 
-| Project | What it’s about |
-| --- | --- |
-| [**Bible**](https://github.com/GiovanniLeonardo/bible) | Bible study with AI-powered deep research |
-| [**Budget**](https://github.com/GiovanniLeonardo/budget) | A personal budgeting app |
-| [**LensCalc**](https://github.com/GiovanniLeonardo/lenscalc) | Capture numbers from a screen and calculate totals |
-| [**Fitness**](https://github.com/GiovanniLeonardo/fitness) | A personal workout routine |
+| Project | What it’s about | Try the live app |
+| --- | --- | --- |
+| [**Bible**](https://github.com/GiovanniLeonardo/bible) | Bible study with AI-powered deep research | [Try the live app →](https://gioleonardo.com/bible/) |
+| [**Budget**](https://github.com/GiovanniLeonardo/budget) | A personal budgeting app | [Try the live app →](https://gioleonardo.com/budget/) |
+| [**LensCalc**](https://github.com/GiovanniLeonardo/lenscalc) | Capture numbers from a screen and calculate totals | [Try the live app →](https://gioleonardo.com/lenscalc/) |
+| [**Fitness**](https://github.com/GiovanniLeonardo/fitness) | A personal workout routine | [Try the live app →](https://gioleonardo.com/fitness/) |
 
 > New projects are added regularly. [Visit my portfolio](https://gioleonardo.com) to browse all public repositories, updated automatically from GitHub.
 
